@@ -37,7 +37,7 @@ importers:
         version: 8.76.0(eslint@9.39.2(jiti@2.7.0)(supports-color@7.2.0))(supports-color@7.2.0)(typescript@5.9.3)
       '@vercel/remix':
         specifier: ^2.16.7
-        version: 2.16.7(@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0))(@remix-run/node@2.17.5(typescript@5.9.3))(@remix-run/server-runtime@2.17.5(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        version: 2.16.7(@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0))(@remix-run/node@2.17.5(typescript@5.9.3))(@remix-run/server-runtime@2.17.5(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       isbot:
         specifier: ^5.2.6
         version: 5.2.6
@@ -53,7 +53,7 @@ importers:
     devDependencies:
       '@remix-run/dev':
         specifier: ^2.17.5
-        version: 2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0)
+        version: 2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0)
       '@types/pg':
         specifier: ^8.23.1
         version: 8.23.1
@@ -97,11 +97,11 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
       vite:
-        specifier: ^8.4.4
-        version: 8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)
+        specifier: ^8.4.5
+        version: 8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)
       vite-tsconfig-paths:
         specifier: ^6.1.1
-        version: 6.1.1(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))
+        version: 6.1.1(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))
 
 packages:
 
@@ -4718,8 +4718,8 @@ packages:
       yaml:
         optional: true
 
-  vite@8.4.4:
-    resolution: {integrity: sha512-UTXAyqEBRcwJNo562rfFirbxBDHRJg7RbYGBdSDsBp+UyZQqc3aOX39Mi0ga4gPT8T0/9w8lMTaDC/RTaJO+RQ==}
+  vite@8.4.5:
+    resolution: {integrity: sha512-D1pBGmAqvuYEVw9z3VK+O6fJfBwr5/C8DFo7oTls79y0gf3lLyXI1zGn8T1mQMenZtdcSPtsB6ag0VsX3sLAhA==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -5658,7 +5658,7 @@ snapshots:
     optionalDependencies:
       '@types/react': 19.3.4
 
-  '@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0)':
+  '@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0)':
     dependencies:
       '@babel/core': 7.29.13(supports-color@7.2.0)
       '@babel/generator': 7.29.7
@@ -5720,7 +5720,7 @@ snapshots:
     optionalDependencies:
       '@remix-run/serve': 2.17.5(supports-color@7.2.0)(typescript@5.9.3)
       typescript: 5.9.3
-      vite: 8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)
     transitivePeerDependencies:
       - '@types/node'
       - babel-plugin-macros
@@ -6372,9 +6372,9 @@ snapshots:
 
   '@vanilla-extract/private@1.0.9': {}
 
-  '@vercel/remix@2.16.7(@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0))(@remix-run/node@2.17.5(typescript@5.9.3))(@remix-run/server-runtime@2.17.5(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@vercel/remix@2.16.7(@remix-run/dev@2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0))(@remix-run/node@2.17.5(typescript@5.9.3))(@remix-run/server-runtime@2.17.5(typescript@5.9.3))(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@remix-run/dev': 2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0)
+      '@remix-run/dev': 2.17.5(@remix-run/react@2.17.5(react-dom@19.3.1(react@19.3.1))(react@19.3.1)(typescript@5.9.3))(@remix-run/serve@2.17.5(supports-color@7.2.0)(typescript@5.9.3))(@types/node@25.9.1)(jiti@2.7.0)(lightningcss@1.33.0)(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0))(yaml@2.9.0)
       '@remix-run/node': 2.17.5(typescript@5.9.3)
       '@remix-run/server-runtime': 2.17.5(typescript@5.9.3)
       '@vercel/static-config': 3.0.0
@@ -9923,12 +9923,12 @@ snapshots:
       - tsx
       - yaml
 
-  vite-tsconfig-paths@6.1.1(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)):
+  vite-tsconfig-paths@6.1.1(supports-color@7.2.0)(typescript@5.9.3)(vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)):
     dependencies:
       debug: 4.4.3(supports-color@7.2.0)
       globrex: 0.1.2
       tsconfck: 3.1.6(typescript@5.9.3)
-      vite: 8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)
+      vite: 8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -9958,7 +9958,7 @@ snapshots:
       lightningcss: 1.33.0
       yaml: 2.9.0
 
-  vite@8.4.4(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0):
+  vite@8.4.5(@types/node@25.9.1)(jiti@2.7.0)(yaml@2.9.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
