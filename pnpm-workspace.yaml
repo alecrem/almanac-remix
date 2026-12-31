@@ -1,0 +1,8 @@
+# Dependency install scripts are not needed to run the app:
+# - esbuild: the native binary comes as an optional dependency.
+# - prisma: preinstall only checks the Node version.
+# - @prisma/engines: the CLI downloads the schema engine on demand.
+allowBuilds:
+  '@prisma/engines': false
+  esbuild: false
+  prisma: false
