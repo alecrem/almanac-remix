@@ -10,3 +10,10 @@ updates:
     schedule:
       interval: "daily"
     open-pull-requests-limit: 10
+    # Prisma 8 replaces the client generation step and runtime, so a
+    # major bump is a migration, not an update. See issue #968.
+    ignore:
+      - dependency-name: "prisma"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@prisma/*"
+        update-types: ["version-update:semver-major"]
